@@ -13,7 +13,7 @@ Postman (or any API testing tool)
 ## Run
 
 ```bash
-mvn quarkus:dev or ./mvnw quarkus:dev
+mvn quarkus:dev
 ```
 
 Application:
