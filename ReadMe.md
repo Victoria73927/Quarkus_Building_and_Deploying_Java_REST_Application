@@ -8,11 +8,12 @@ Quarkus: Building and Deploying a Java REST Application
 
 Java 21
 Maven 3.9+
+Postman (or any API testing tool)
 
 ## Run
 
 ```bash
-mvn quarkus:dev
+mvn quarkus:dev or ./mvnw quarkus:dev
 ```
 
 Application:
