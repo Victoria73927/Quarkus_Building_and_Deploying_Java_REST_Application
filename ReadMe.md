@@ -47,7 +47,6 @@ Victoria Macpepple
 Student ID: 73927
 
 Olukorede odeinde 
- 
 Student ID:74363
 
 Victoria Macpepple (73927)
